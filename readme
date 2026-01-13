@@ -1,1 +1,7 @@
-MAIN assigment code  regression Analysis
+# Online Shopping Purchase Prediction
+
+This project builds a simple AI model that tries to guess whether a visitor on an online shopping website will buy something or not. It looks at things like how many pages the user visited, how much time they spent, what month it is, whether it’s a weekend, and whether the user is a returning visitor.
+
+Using this data, the program trains a K-Nearest Neighbors (KNN) model, tests it on new users, and shows how well it performs by reporting how many predictions were correct, how many were wrong, and how well it detects real buyers and non-buyers.
+
+The goal of this project is to show how machine learning can be used to understand customer behavior and help online stores make smarter decisions.
